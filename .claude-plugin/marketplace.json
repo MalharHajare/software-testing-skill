@@ -1,0 +1,11 @@
+{
+  "name": "software-testing-skill",
+  "owner": { "name": "MalharHajare" },
+  "plugins": [
+    {
+      "name": "software-testing",
+      "source": "./",
+      "description": "Principle-driven software testing skill with an explained test report and improvement tips."
+    }
+  ]
+}

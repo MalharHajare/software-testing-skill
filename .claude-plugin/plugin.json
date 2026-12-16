@@ -1,0 +1,7 @@
+{
+  "name": "software-testing",
+  "version": "1.0.0",
+  "description": "Principle-driven software testing for any codebase: test plan, white-box and black-box test design, unit to acceptance testing, defect management, metrics, and a plain-English report with improvement tips.",
+  "license": "MIT",
+  "keywords": ["testing", "qa", "test-plan", "coverage", "unit-testing", "v-model", "defect-management"]
+}
